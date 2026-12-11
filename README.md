@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Tornike
  
 ### About Me
-I am a motivated **Fullstack Developer** specializing in **React, Angular**, and **Python (Flask)**. I am passionate about building **innovative, user-centered, and responsive web applications**, from pixel-perfect UI to robust backend logic — with a strong focus on **UI/UX, accessibility, and maintainable code**.
+I am a motivated **Fullstack Developer** specializing in **React, Angular** and **Python (Flask)**. I am passionate about building **innovative, user-centered, and responsive web applications**, from pixel-perfect UI to robust backend logic — with a strong focus on **UI/UX, accessibility, and maintainable code**.
  
 Driven by a desire to deepen my knowledge and apply best practices, I consistently explore **modern front-end and back-end technologies**, optimize workflows with Git & GitHub, and collaborate effectively in both individual and team projects. My goal is to transform **theoretical knowledge into practical, impactful experiences** — building web applications that are visually appealing, functional, accessible, and backed by solid server-side architecture.
  
@@ -27,7 +27,7 @@ Driven by a desire to deepen my knowledge and apply best practices, I consistent
  
 | Project | Tech Stack | Demo | GitHub |
 |---------|------------|------|--------|
-| **Unsplash tk-gallery 📷** | React, TypeScript, Redux Toolkit, React Query (TanStack), React Router, Vite, Axios, Tailwind CSS, Git, GitHub | [Live](https://unsplash-tk-gallery.vercel.app/) | [Repo](https://github.com/TornikeKhutsishvili/unsplash-tk-gallery) |
+| **Unsplash tkgallery 📷** | React, TypeScript, Redux Toolkit, React Query (TanStack), React Router, Vite, Axios, Tailwind CSS, Git, GitHub | [Live](https://unsplash-tk-gallery.vercel.app/) | [Repo](https://github.com/TornikeKhutsishvili/unsplash-tk-gallery) |
 | **TKShop 🛒** | Angular 20, TypeScript, SCSS, Bootstrap 5, RxJS, Signals, API, Git, GitHub | [Live](https://tornikekhutsishvili-ecommerce-tkshop.netlify.app/) | [Repo](https://github.com/TornikeKhutsishvili/ecommerce-site) |
 | **Wanderlust ✦** | React, TypeScript, Vite, Tailwind CSS, Redux Toolkit, React Router, Hooks, i18next, Axios, dnd kit, Git, GitHub | [Live](https://wanderlust-tk.vercel.app/) | [Repo](https://github.com/TornikeKhutsishvili/wanderlust) |
 | **Jobboard 📝** | Python, Flask, Flask-SQLAlchemy, Flask-Bcrypt, Flask-WTF, Flask-Login, Jinja2, Pillow, pytest, logging, aiohttp, gunicorn | [Live](https://jobboard-tefa.onrender.com/) | [Repo](https://github.com/TornikeKhutsishvili/jobboard) |
